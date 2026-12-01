@@ -1,9 +1,9 @@
-<svg width="1166" height="184" xmlns="http://www.w3.org/2000/svg"><desc>Generated with pacman-contribution-graph on Mon Nov 30 2026 05:39:44 GMT+0000 (Coordinated Universal Time)</desc><metadata>
+<svg width="1166" height="184" xmlns="http://www.w3.org/2000/svg"><desc>Generated with pacman-contribution-graph on Tue Dec 01 2026 13:37:42 GMT+0000 (Coordinated Universal Time)</desc><metadata>
 		<info>
 			<frames>66</frames>
 			<frameRate>5</frameRate>
 			<durationMs>13200</durationMs>
-			<generatedOn>2026-11-30T05:39:44.484Z</generatedOn>
+			<generatedOn>2026-12-01T13:37:42.688Z</generatedOn>
 		</info>
 	</metadata><rect width="100%" height="100%" fill="#0d1117"/><defs>
                 <symbol id="ghost-blinky-up" viewBox="0 0 20 20">
@@ -129,7 +129,7 @@
 			<animateTransform attributeName="transform" type="translate" 
 				dur="13200ms" repeatCount="indefinite"
 				keyTimes="0;0.0154;0.0308;0.0462;0.0615;0.0769;0.0923;0.1077;0.1231;0.1385;0.1538;0.1692;0.1846;0.2;0.2154;0.2308;0.2462;0.2615;0.2769;0.2923;0.3077;0.3231;0.3385;0.3538;0.3692;0.3846;0.4;0.4154;0.4308;0.4462;0.4615;0.4769;0.4923;0.5077;0.5231;0.5385;0.5538;0.5692;0.5846;0.6;0.6154;0.6308;0.6462;0.815;0.8154;0.8308;0.8462;0.8615;0.8769;0.8923;0.9077;0.9231;0.9385;0.9538;0.9692;0.9846;1"
-				values="572,37;594,37;616,37;616,15;638,15;660,15;682,15;704,15;726,15;748,15;770,15;792,15;814,15;836,15;858,15;880,15;902,15;924,15;946,15;968,15;990,15;1012,15;1034,15;1056,15;1078,15;1100,15;1111,15;1122,15;1122,26;1122,37;1111,37;1100,37;1100,26;1100,15;1111,15;1122,15;1133,15;1144,15;1144,26;1144,37;1133,37;1122,37;1100,37;1100,37;572,37;594,37;616,37;616,15;638,15;660,15;682,15;660,15;638,15;616,15;594,15;572,15;550,15"
+				values="572,37;594,37;616,37;616,15;638,15;660,15;682,15;704,15;726,15;748,15;770,15;792,15;814,15;836,15;858,15;880,15;902,15;924,15;946,15;968,15;990,15;1012,15;1034,15;1056,15;1078,15;1100,15;1100,26;1100,37;1111,37;1122,37;1122,26;1122,15;1133,15;1144,15;1144,26;1144,37;1133,37;1122,37;1111,37;1100,37;1100,26;1100,15;1078,15;1078,15;572,37;594,37;616,37;616,15;638,15;660,15;682,15;660,15;638,15;616,15;594,15;572,15;550,15"
 				additive="replace"/><use href="#ghost-blinky-up" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="13200ms" repeatCount="indefinite"
@@ -154,7 +154,7 @@
 			<animateTransform attributeName="transform" type="translate" 
 				dur="13200ms" repeatCount="indefinite"
 				keyTimes="0;0.1381;0.1385;0.1688;0.1692;0.1846;0.2;0.2154;0.2308;0.2462;0.2615;0.2769;0.2923;0.3077;0.3231;0.3385;0.3538;0.3692;0.3846;0.4;0.4154;0.4308;0.4462;0.4615;0.4769;0.4923;0.5077;0.5231;0.5385;0.5538;0.5692;0.5846;0.6;0.6154;0.6308;0.6462;0.815;0.8154;0.9535;0.9538;0.9842;0.9846;1"
-				values="550,81;550,81;572,59;572,59;572,37;594,37;616,37;638,37;660,37;682,37;682,59;682,81;682,103;704,103;726,103;726,125;748,125;770,125;792,125;792,136;792,147;803,147;814,147;814,136;814,125;825,125;836,125;836,136;836,147;847,147;858,147;869,147;880,147;891,147;902,147;924,147;924,147;550,81;550,81;572,59;572,59;572,37;550,37"
+				values="550,81;550,81;572,59;572,59;572,37;594,37;616,37;638,37;660,37;682,37;682,59;682,81;682,103;704,103;726,103;726,125;748,125;770,125;792,125;792,136;792,147;803,147;814,147;825,147;836,147;836,136;836,125;825,125;814,125;803,125;792,125;792,136;792,147;803,147;814,147;836,147;836,147;550,81;550,81;572,59;572,59;572,37;550,37"
 				additive="replace"/><use href="#ghost-inky-up" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="13200ms" repeatCount="indefinite"
@@ -184,7 +184,7 @@
 			<animateTransform attributeName="transform" type="translate" 
 				dur="13200ms" repeatCount="indefinite"
 				keyTimes="0;0.2919;0.2923;0.3077;0.3231;0.3385;0.3538;0.3692;0.3846;0.4;0.4154;0.4308;0.4462;0.4615;0.4769;0.4923;0.5077;0.5231;0.5385;0.5538;0.5692;0.5846;0.6;0.6154;0.6308;0.6462;0.815;0.8154;1"
-				values="572,81;572,81;572,59;572,37;550,37;528,37;528,15;506,15;484,15;473,15;462,15;451,15;440,15;429,15;418,15;407,15;396,15;385,15;374,15;363,15;352,15;341,15;330,15;319,15;308,15;286,15;286,15;572,81;572,81"
+				values="572,81;572,81;572,59;572,37;550,37;528,37;528,15;506,15;484,15;473,15;462,15;451,15;440,15;429,15;418,15;407,15;396,15;396,26;396,37;385,37;374,37;363,37;352,37;352,26;352,15;330,15;330,15;572,81;572,81"
 				additive="replace"/><use href="#ghost-pinky-up" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="13200ms" repeatCount="indefinite"
@@ -209,7 +209,7 @@
 			<animateTransform attributeName="transform" type="translate" 
 				dur="13200ms" repeatCount="indefinite"
 				keyTimes="0;0.4458;0.4462;0.4765;0.4769;0.4923;0.5077;0.5231;0.5385;0.5538;0.5692;0.5846;0.6;0.6154;0.6308;0.6462;0.815;0.8154;1"
-				values="594,81;594,81;572,59;572,59;561,59;550,59;550,70;572,81;561,81;572,81;561,81;572,81;572,70;572,81;572,70;572,59;572,59;594,81;594,81"
+				values="594,81;594,81;572,59;572,59;561,59;550,59;550,70;572,81;583,81;572,81;572,70;572,81;561,81;572,81;572,70;572,59;572,59;594,81;594,81"
 				additive="replace"/><use href="#ghost-clyde-up" width="20" height="20" visibility="visible">
 				<animate attributeName="visibility" 
 					dur="13200ms" repeatCount="indefinite"
@@ -218,7 +218,7 @@
 			</use><use href="#ghost-eyes-up" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="13200ms" repeatCount="indefinite"
-					keyTimes="0.0000;0.6154;0.6308;1.0000"
+					keyTimes="0.0000;0.5846;0.6000;1.0000"
 					values="hidden;visible;hidden;hidden" />
 			</use><use href="#ghost-eyes-down" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
@@ -228,8 +228,13 @@
 			</use><use href="#ghost-eyes-left" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="13200ms" repeatCount="indefinite"
-					keyTimes="0.0000;0.5538;0.5692;0.5846;0.6000;1.0000"
-					values="hidden;visible;hidden;visible;hidden;hidden" />
+					keyTimes="0.0000;0.6154;0.6308;1.0000"
+					values="hidden;visible;hidden;hidden" />
+			</use><use href="#ghost-eyes-right" width="20" height="20" visibility="hidden">
+				<animate attributeName="visibility" 
+					dur="13200ms" repeatCount="indefinite"
+					keyTimes="0.0000;0.5538;0.5692;1.0000"
+					values="hidden;visible;hidden;hidden" />
 			</use><use href="#ghost-scared" width="20" height="20" visibility="hidden">
 				<animate attributeName="visibility" 
 					dur="13200ms" repeatCount="indefinite"
